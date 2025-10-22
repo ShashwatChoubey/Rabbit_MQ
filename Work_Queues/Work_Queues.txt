@@ -1,0 +1,20 @@
+🧠 RAM Used Before: 13496.63 MB
+🧠 RAM Used After: 13501.96 MB
+⚙️  CPU Usage Before: 2.2%
+⚙️  CPU Usage After: 6.1%
+⏱️  Time taken: 1.01 seconds
+
+In work queue we use one producer but run multiple consumers so that the workload is divided and each consumer deliver the message to the destination. We make queue durable & delivery  mode = 2/persistent so that even if RabbitMQ server is lost the message is saved. The message are distributed one by one & it can cause workload to avoid this we use ack ,that is until the consumer tell message is delivered & we acknw it no new message is given to it
+
+How i checked its working correct -
+1.i stopped it & ran again before producer ran my consumer started receiving message
+2.i used 100 data to check duplicate problem
+
+Adv-
+Task Distribution
+Message Persistence
+Fault Tolerance
+
+Disadv-
+No Built-in Message Deduplication
+Message Loss (if not configured properly)

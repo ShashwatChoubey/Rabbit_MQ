@@ -1,0 +1,19 @@
+To	Routing key	Arguments	
+amq.gen-I5VsTPoDp8kU_dftxnCiuQ
+#.goal	
+amq.gen-IxMfssYEBzxhNVM3Y_GzRg
+volleyball.#	
+amq.gen-eyllF7rzklZnmB1fs5tsMg
+*.runout	
+amq.gen-pxPF9XQBP4fVT9U2eOlPgQ
+india.#	
+
+The topic protocol is a kind of a variant of direct protocol.The things it does  is provide flexibility.Here in the routing key we used different symbols with the word to allow pattern matching.The symbols are * -> only one word is allow before or after the key depending on the position of the symbol like *.cricket then india.cricket is allowed but not india.runout.cricket. # -> zero or many words are allowed before or after depending on the symbol exp - volleyball.# allows volleyball.us as well as volleyball.us.spike but not volleyball.The .is used sperate the symbol & key
+
+Adv-
+Flexible Routing with Wildcards
+Supports Complex Use Cases
+
+Dis-
+More Complex Than Direct or Fanout
+Routing Key Discipline Needed

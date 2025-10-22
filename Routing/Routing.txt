@@ -1,0 +1,16 @@
+To	                               Routing key	                                Arguments	
+amq.gen-IBUf15Wz6F9grQ99zZsm8g          Gamma	
+amq.gen-JU9C6wrdTxCVLFnchvTZbw          Alpha	
+amq.gen-fbOBYRR9cgtyvKcdw1H71w          Beta	
+
+This protocol also give message multiple consumer but with a filtering system. Its like labelling the data & the consumer which has a the particular label receive that data.Multiple queue can have same label.Here we use a exchange called direct & the labels are called routingkey
+
+Adv-
+Fine-Grained Message Control
+Multiple Queues for Multiple Needs
+Reduces Overhead for Consumers
+
+Disadv-
+Static Routing Keys
+No Built-in Message Duplication
+Management Overhead

@@ -1,0 +1,8 @@
+🧠 RAM Used Before: 12870.66 MB
+🧠 RAM Used After: 12899.41 MB
+⚙️  CPU Usage Before: 0.8%
+⚙️  CPU Usage After: 2.1%
+⏱️  Time taken: 7.80 seconds
+
+
+I generated a huge amount of dummy data to see the performance but found that the producer is able to send data very quickly its the consumer where more time is begin taken to complete its task fully

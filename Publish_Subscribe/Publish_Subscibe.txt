@@ -1,0 +1,26 @@
+This exchange
+
+⇓
+
+To	Routing key	Arguments	
+amq.gen-7x7PMH3DCoKawS8T7FXGrw
+amq.gen-7x7PMH3DCoKawS8T7FXGrw	
+amq.gen-LZr2Ku1Mh9QssRsAcb0HPQ
+amq.gen-LZr2Ku1Mh9QssRsAcb0HPQ	
+amq.gen-XC4UfCkEHtaOcEzqVYzDww
+amq.gen-XC4UfCkEHtaOcEzqVYzDww	
+
+
+The best way to describe this protoco is radio.Here we have one producer but multiple consumer.We learn about function of exchange that our prodcuer does not send message to queue but it send to exchange which then send it to queue.The exchange we use before was a a deault one exchange  which does binding on the name of the qeueu.Here we use a exchange called fanout in this whoever is bind to the producer will get the message.The queue is declared only on the consumer side & is a temporay queue with random name which is bind or connected to the producer using binding.Binding is what connect queue and exchange(like loggers in code).In my code i send the same data to 3 consumers
+
+Adv -
+No Naming Conflicts
+Perfect for Temporary Consumer
+Multiple Independent Subscribers
+
+Disadv-
+No Durability / Persistence
+Hard to Debug Later
+No Message History
+
+

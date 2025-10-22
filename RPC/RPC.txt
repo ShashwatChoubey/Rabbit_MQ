@@ -1,0 +1,9 @@
+This protocol is used when we want to send some data as client and the server will do a function on that data & return it.First the client send data & instead of using queue for every single data we have one queue for a client.There is reply to & correlation id.When the user send it also send a unique id called correlation id when the data is process the reply_to(from client)side tell it where the server shoud send the data back using correlation id.If correlation id does not matches the message is ignore
+
+Adv-
+Loose Coupling Between Client and Server
+Asynchronous + Request/Response = Powerful Combo
+
+Dis-
+Complex to Implement Compared to HTTP APIs
+One Reply Queue per Client = Scaling Limit
